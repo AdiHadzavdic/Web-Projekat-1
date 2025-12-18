@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Moj Portfolio</title>
+
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="icon" type="image/png" href="images/PlayStation-Logo-1.png" />
+  </head>
+
+  <body>
+    <header>
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" />
+
+      <label for="nav-toggle" class="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+
+      <nav>
+        <a href="#home" class="btn" style="background: #555">Home</a>
+        <a href="#vjestine" class="btn">Vještine</a>
+        <a href="#projekti" class="btn">Projekti</a>
+        <a href="blog.html" class="btn">Blog</a>
+        <a href="galerija.html" class="btn">Galerija</a>
+        <a href="kontakt.html" class="btn">Kontakt</a>
+      </nav>
+
+      <div class="nav-overlay"></div>
+    </header>
+
+    <section class="section section-home" id="home">
+      <div class="home-img">
+        <img src="images/pixil-frame-0 (2).png" />
+      </div>
+
+      <div class="home-content">
+        <h1>Zdravo,<br />ja sam Adi</h1>
+        <p>
+          Student sam PMF-a UNSA.<br />
+          Dobrodošli na moj website.
+        </p>
+        <a href="#about" class="btn">Više o meni</a>
+      </div>
+    </section>
+
+    <section class="section section-about" id="about">
+      <h2>O meni</h2>
+      <p>
+        Kao studenta završne godine I ciklusa Teorijske kompjuterske nauke
+        najviše me zanimaju matematika i programiranje. Posebno me zanimaju
+        oblasti diskretne matematike, algoritmi i web dizajn.
+        <br /><br />
+        Moj trenutni cilj je uspješno diplomirati, a potom započeti
+        profesionalnu karijeru u IT sektoru. Tokom studija sam stekao brojna
+        znanja i vještine koje iz dana u dan unapređujem kroz samostalno učenje
+        i praktičan rad na projektima.
+        <br /><br />
+        Pored tehničkog usmjerenja, aktivno se bavim fotografijom, snimanjem,
+        montažom i komponovanjem muzike, te mi je dugoročni cilj povezati znanja
+        iz oblasti umjetnosti sa kompjuterskim naukama.
+      </p>
+    </section>
+
+    <section class="section section-vjestine" id="vjestine">
+      <input type="checkbox" id="ucitaj-vjestine" hidden />
+
+      <div class="vjestine-header">
+        <h2>Vještine</h2>
+        <label for="ucitaj-vjestine" class="btn ucitaj-vjestine-btn"
+          >Učitaj vještine</label
+        >
+      </div>
+
+      <div class="vjestine-grid">
+        <div class="card skill-card">
+          <h3>HTML/CSS</h3>
+          <div class="progress">
+            <div class="progress-bar" style="--level: 30%"></div>
+          </div>
+        </div>
+        <div class="card skill-card">
+          <h3>JavaScript</h3>
+          <div class="progress">
+            <div class="progress-bar" style="--level: 10%"></div>
+          </div>
+        </div>
+        <div class="card skill-card">
+          <h3>Python</h3>
+          <div class="progress">
+            <div class="progress-bar" style="--level: 60%"></div>
+          </div>
+        </div>
+        <div class="card skill-card">
+          <h3>C++</h3>
+          <div class="progress">
+            <div class="progress-bar" style="--level: 70%"></div>
+          </div>
+        </div>
+        <div class="card skill-card">
+          <h3>Java</h3>
+          <div class="progress">
+            <div class="progress-bar" style="--level: 40%"></div>
+          </div>
+        </div>
+        <div class="card skill-card">
+          <h3>SQL</h3>
+          <div class="progress">
+            <div class="progress-bar" style="--level: 50%"></div>
+          </div>
+        </div>
+        <div class="card skill-card">
+          <h3>Foto/Video</h3>
+          <div class="progress">
+            <div class="progress-bar" style="--level: 80%"></div>
+          </div>
+        </div>
+        <div class="card skill-card">
+          <h3>Klavir/Gitara</h3>
+          <div class="progress">
+            <div class="progress-bar" style="--level: 90%"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-projekti" id="projekti">
+      <h2>Projekti</h2>
+
+      <div class="projekti-grid">
+        <div class="card project-card">
+          <img src="images/kometa.jpeg" />
+          <h3>Komete</h3>
+          <p>Maturski rad iz fizike na temu Kometa.</p>
+
+          <input type="checkbox" id="modal1" hidden />
+          <label for="modal1" class="project-overlay"></label>
+
+          <div class="project-modal">
+            <div class="modal-header">
+              <span>Komete</span>
+              <label for="modal1" class="modal-x">X</label>
+            </div>
+            <div class="modal-content">
+              <img src="images/kometa.jpeg" />
+              <p>
+                Komete su za mene najzanimljiviji fenomen na noćnom nebu. Zbog
+                toga sam odlučio da moj maturski rad u srednjoj školi iz fizike
+                bude upravo na temu kometa. Kroz ovaj rad sam istraživao njihovu
+                historiju, porijeklo, fizičke karakteristike i značaj u
+                astronomiji. <br />
+                U Oktobru 2024. godine, imao sam priliku da posmatram i
+                fotografišem kometu C/2023 A3 (Tsuchinshan-ATLAS) i tu
+                fotografiju možete vidjeti iznad.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="card project-card">
+          <img src="images/jobfair_logo.png" />
+          <h3>JobFair</h3>
+          <p>Clan IT tima na 16. JobFAIR-u.</p>
+
+          <input type="checkbox" id="modal2" hidden />
+          <label for="modal2" class="project-overlay"></label>
+
+          <div class="project-modal">
+            <div class="modal-header">
+              <span>JobFair</span>
+              <label for="modal2" class="modal-x">X</label>
+            </div>
+            <div class="modal-content">
+              <img src="images/jobfair_logo.png" />
+              <p>
+                JobFair je sajam zapošljavanja za studente i diplomce tehničko -
+                tehnoloških fakulteta i ekonomije. 2024. godine održan je 16.
+                put u organizaciji udruženja studenata elektrotehnike i
+                računarstva EESTEC Sarajevo. Kao član IT tima, bio sam zadužen
+                za tehničku podršku tokom događaja, uključujući postavljanje i
+                održavanje nove web stranice sajma, kao i pomoć učesnicima i
+                posjetiocima sa tehničkim pitanjima.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="card project-card">
+          <img src="images/damage.png" />
+          <h3>DAMAGE</h3>
+          <p>Kratki film o mentalnom zdravlju mladih.</p>
+
+          <input type="checkbox" id="modal3" hidden />
+          <label for="modal3" class="project-overlay"></label>
+
+          <div class="project-modal">
+            <div class="modal-header">
+              <span>DAMAGE</span>
+              <label for="modal3" class="modal-x">X</label>
+            </div>
+            <div class="modal-content">
+              <img src="images/damage.png" />
+              <p>
+                DAMAGE je kratkometražni film koji prati pet srednjoškolaca,
+                svaki sa svojim ličnim problemima i izazovima. Kroz njihove
+                priče, film istražuje teme mentalnog zdravlja, vršnjačkog
+                pritiska i samoprihvatanja. Ovaj film predstavlja moj prvi
+                ozbiljniji projekat u oblasti snimanja i montaže i zaista sam
+                naučio mnogo kroz čitav proces.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <p>&copy; 2025 Adi</p>
+      <div class="drustvene">
+        <a
+          href="https://www.linkedin.com/in/adi-hadzavdic-18a1352a0/"
+          class="drustvena-btn"
+        >
+          <img src="images/linkedin wh.png" />
+        </a>
+
+        <a href="https://www.instagram.com/adihadzavdic/" class="drustvena-btn">
+          <img src="images/ig white.png" />
+        </a>
+
+        <a
+          href="https://youtu.be/dQw4w9WgXcQ?si=nI66J0_tft1Nm4_F"
+          class="drustvena-btn"
+        >
+          <img src="images/yt white.png" />
+        </a>
+      </div>
+    </footer>
+  </body>
+</html>

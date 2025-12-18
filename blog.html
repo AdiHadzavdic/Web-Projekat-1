@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap"
+      rel="stylesheet"
+    />
+    <title>Moj Portfolio</title>
+    <link rel="icon" type="image/png" href="images/PlayStation-Logo-1.png" />
+  </head>
+  <body>
+    <header>
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" />
+
+      <label for="nav-toggle" class="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+
+      <nav>
+        <a href="index.html#home" class="btn" style="background: #555">Home</a>
+        <a href="index.html#vjestine" class="btn">Vještine</a>
+        <a href="index.html#projekti" class="btn">Projekti</a>
+        <a href="blog.html" class="btn">Blog</a>
+        <a href="galerija.html" class="btn">Galerija</a>
+        <a href="kontakt.html" class="btn">Kontakt</a>
+      </nav>
+
+      <div class="nav-overlay"></div>
+    </header>
+
+    <section class="section section-blog" id="blog">
+      <h2>Blog</h2>
+
+      <div class="blog-grid">
+        <div class="card blog-card">
+          <!-- Slika sa <a href="https://pixabay.com/users/502designs-1370596/?utm_source=link-attribution&utm_medium=referral&utm_campaign=image&utm_content=921458">Joshua Robins</a> from <a href="https://pixabay.com//?utm_source=link-attribution&utm_medium=referral&utm_campaign=image&utm_content=921458">Pixabay</a> -->
+          <img src="images/ram-921458_1280.jpg" />
+          <h3>Zašto RAM postaje sve skuplji?</h3>
+          <p>
+            Rast cijena memorije pokreću AI i serverska potražnja, a ne obični
+            korisnici.
+          </p>
+
+          <input type="checkbox" id="modal1" hidden />
+          <label for="modal1" class="blog-overlay"></label>
+
+          <div class="blog-modal">
+            <div class="modal-header">
+              <span>Zašto RAM postaje sve skuplji?</span>
+              <label for="modal1" class="modal-x">X</label>
+            </div>
+            <div class="modal-content">
+              <img src="images/ram-921458_1280.jpg" />
+              <p>
+                RAM je nekada bio jednostavna i lako zanemarena komponenta, ali
+                je danas jedan od najnestabilnijih dijelova tržišta računara.
+                Rast cijena nije uzrokovan potrošačima, već ogromnom potražnjom
+                za DRAM-om u AI, serverskim i podatkovnim centrima. Proizvođači
+                daju prioritet HBM-u i serverskoj memoriji zbog većih profita,
+                što poskupljuje potrošački RAM, GPU memoriju i SSD-ove.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="card blog-card">
+          <!-- Slika od Cloudflare -->
+          <img src="images/cloudflare.png" />
+          <h3>Uzrok pada Cloudflare-a 18.11</h3>
+          <p>Cloudflare objavio oficijelni izveštaj o padu.</p>
+
+          <input type="checkbox" id="modal2" hidden />
+          <label for="modal2" class="blog-overlay"></label>
+
+          <div class="blog-modal">
+            <div class="modal-header">
+              <span>Uzrok pada Cloudflare-a 18.11</span>
+              <label for="modal2" class="modal-x">X</label>
+            </div>
+            <div class="modal-content">
+              <img
+                src="images/cloudflare.png"
+                style="background-color: white"
+              />
+              <p>
+                Dana 18. novembra 2025. Cloudflare je imao velike probleme s
+                isporukom mrežnog prometa, zbog čega su korisnici dobijali
+                grešku prilikom pristupa sajtovima poput ChatGPT, X, Klix, Olx i
+                drugi. Problem je bio uzrokovan promjenom dozvola u bazi
+                podataka koja je rezultirala prevelikim “feature file” fajlom za
+                Bot Management sistem. Problem je identificiran i riješen istog
+                dana: fajl je vraćen na prethodnu verziju, promet je
+                normalizovan do 14:30, a svi sistemi su bili u potpunosti
+                funkcionalni do 17:06.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="card blog-card">
+          <!-- Slika od Sandfall Interactive -->
+          <img src="images/e33.jpg" />
+          <h3>E33 nastavlja da obara rekorde</h3>
+          <p>
+            Kako debitantski naslov indie studija osvaja fanove i kritičare.
+          </p>
+
+          <input type="checkbox" id="modal3" hidden />
+          <label for="modal3" class="blog-overlay"></label>
+
+          <div class="blog-modal">
+            <div class="modal-header">
+              <span>E33 nastavlja da obara rekorde</span>
+              <label for="modal3" class="modal-x">X</label>
+            </div>
+            <div class="modal-content">
+              <img src="images/e33.jpg" />
+              <p>
+                Clair Obscur: Expedition 33 je role-playing video igra razvijena
+                od strane nezavisnog francuskog studija Sandfall Interative koja
+                je izašla u aprilu ove godine. Smještena u dark-fantasy Belle
+                Epoque svijetu, igra prati tim volontera koji pokusavaju
+                uništiti Paintress, biće koje svake godine briše sve mlađe
+                ljude. <br />
+                Igra je dobila pohvale za svoju atmosferu, priču i jedinstven
+                umjetnički stil, od strane igraca kao i kritičara. Na
+                Metacritic-u, E33 je dostigla najveći korisnički rating svih
+                vremena, a na Game Awards 2025, je oborila rekorde za najviše
+                nominacija (13) i osvojenih nagrada (9) uključujući igru godine.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <p>&copy; 2025 Adi</p>
+      <div class="drustvene">
+        <a
+          href="https://www.linkedin.com/in/adi-hadzavdic-18a1352a0/"
+          class="drustvena-btn"
+        >
+          <img src="images/linkedin wh.png" />
+        </a>
+
+        <a href="https://www.instagram.com/adihadzavdic/" class="drustvena-btn">
+          <img src="images/ig white.png" />
+        </a>
+
+        <a
+          href="https://youtu.be/dQw4w9WgXcQ?si=nI66J0_tft1Nm4_F"
+          class="drustvena-btn"
+        >
+          <img src="images/yt white.png" />
+        </a>
+      </div>
+    </footer>
+  </body>
+</html>
